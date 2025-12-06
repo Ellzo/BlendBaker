@@ -7,7 +7,7 @@
 ### MVP-0-repo-skeleton
 - **Title**: Repository Skeleton & Workflow
 - **Description**: Initialize the repository with `plan.md`, `README.md`, and `devflow.py` to manage the development workflow.
-- **Status**: awaiting test
+- **Status**: done
 - **Owner**: copilot
 - **Tests**:
   1. verify files exist: `ls -la plan.md README.md devflow.py`
@@ -17,7 +17,7 @@
 ### MVP-1-backend-api
 - **Title**: Backend FastAPI App
 - **Description**: Create the FastAPI app with `/upload`, `/jobs`, and `/health` endpoints. Set up SQLite DB and Redis queue connection.
-- **Status**: not started
+- **Status**: awaiting test
 - **Owner**: copilot
 - **Tests**:
   1. `curl http://localhost:8000/health` returns 200.
